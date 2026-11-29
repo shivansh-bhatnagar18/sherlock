@@ -1,4 +1,3 @@
-APClips
 Airliners
 Apple Developer
 Apple Discussions
@@ -8,7 +7,6 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-Gumroad
 HackerEarth
 HackerNews
 Hashnode
@@ -17,11 +15,9 @@ Instapaper
 LessWrong
 LinkedIn
 Linktree
-LushStories
 Open Collective
 PCGamer
 PepperIT
-Pychess
 Rarible
 Reddit
 ReverbNation
@@ -30,6 +26,7 @@ Scribd
 SlideShare
 Splice
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -38,11 +35,9 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
