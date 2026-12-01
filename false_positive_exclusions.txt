@@ -1,23 +1,23 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
 Chatujme.cz
+DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
 HackerEarth
 HackerNews
 Hashnode
-Houzz
 Hubski
 Instapaper
 LessWrong
 LinkedIn
 Linktree
 LushStories
-NitroType
 Open Collective
 PCGamer
 PepperIT
@@ -29,18 +29,20 @@ Scribd
 SlideShare
 Splice
 Spotify
-Trakt
 TryHackMe
 Velomania
+Venmo
 Vero
 Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
 fixya
+hunting
 igromania
 interpals
 mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
