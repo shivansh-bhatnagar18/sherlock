@@ -4,6 +4,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BoardGameGeek
 Chatujme.cz
 DeviantArt
 Discord.bio
@@ -31,18 +32,17 @@ Splice
 Spotify
 TryHackMe
 Velomania
-Venmo
 Vero
 Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
+eintracht
 fixya
 hunting
 igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
 xHamster
