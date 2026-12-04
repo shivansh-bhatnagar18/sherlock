@@ -1,17 +1,14 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BoardGameGeek
 Chatujme.cz
 DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
 HackerEarth
-HackerNews
 Hashnode
 Hubski
 Instapaper
@@ -30,6 +27,8 @@ Scribd
 SlideShare
 Splice
 Spotify
+TikTok
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -37,12 +36,11 @@ Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
-eintracht
 fixya
 hunting
 igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
-xHamster
