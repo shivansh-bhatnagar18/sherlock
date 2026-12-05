@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -8,6 +9,7 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+Gumroad
 HackerEarth
 Hashnode
 Hubski
@@ -19,15 +21,14 @@ LushStories
 Open Collective
 PCGamer
 PepperIT
+Pychess
 Rarible
 Reddit
 ReverbNation
 RocketTube
 Scribd
 SlideShare
-Splice
 Spotify
-TikTok
 Trakt
 TryHackMe
 Velomania
