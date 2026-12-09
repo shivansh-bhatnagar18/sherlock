@@ -4,12 +4,14 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
+Carbonmade
+Championat
 Chatujme.cz
 DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-GitHub
 HackerEarth
 Hashnode
 Hubski
@@ -17,6 +19,7 @@ Instapaper
 LessWrong
 LinkedIn
 Linktree
+LushStories
 Open Collective
 PCGamer
 PepperIT
@@ -40,4 +43,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
