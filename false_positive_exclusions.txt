@@ -1,14 +1,13 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 DeviantArt
 Discord.bio
-Eintracht Frankfurt Forum
 GaiaOnline
 GeeksforGeeks
 HackerEarth
@@ -19,6 +18,7 @@ LessWrong
 LinkedIn
 Linktree
 LushStories
+Memrise
 Open Collective
 PCGamer
 PepperIT
@@ -45,3 +45,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
