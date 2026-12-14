@@ -18,6 +18,7 @@ Linktree
 LushStories
 Memrise
 Open Collective
+Outgress
 PCGamer
 PepperIT
 Rarible
@@ -40,6 +41,7 @@ hunting
 igromania
 interpals
 mercadolivre
+nnRU
 opennet
 phpRU
 social.tchncs.de
