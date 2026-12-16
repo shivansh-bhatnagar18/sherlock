@@ -18,7 +18,6 @@ Linktree
 LushStories
 Memrise
 Open Collective
-Outgress
 PCGamer
 PepperIT
 Rarible
@@ -32,7 +31,6 @@ Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
