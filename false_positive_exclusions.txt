@@ -29,7 +29,6 @@ RocketTube
 Scribd
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -45,4 +44,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
