@@ -4,7 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 DeviantArt
@@ -15,6 +14,8 @@ HackerEarth
 Hashnode
 Hubski
 Instapaper
+Kongregate
+LessWrong
 LinkedIn
 Linktree
 LushStories
@@ -29,13 +30,14 @@ RocketTube
 Scribd
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
+eintracht
 fixya
 hunting
 igromania
