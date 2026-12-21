@@ -3,13 +3,11 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 DeviantArt
 Discord.bio
 GaiaOnline
-GeeksforGeeks
 HackerEarth
 Hashnode
 Hubski
@@ -30,11 +28,12 @@ RocketTube
 Scribd
 SlideShare
 Spotify
-Trakt
 TryHackMe
+Velog
 Velomania
 Vero
 Wikipedia
+Wordnik
 YandexMusic
 authorSTREAM
 dailykos
