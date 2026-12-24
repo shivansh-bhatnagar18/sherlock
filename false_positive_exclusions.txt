@@ -1,11 +1,12 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
+Crevado
 DeviantArt
 Discord.bio
 GaiaOnline
@@ -14,6 +15,7 @@ HackerEarth
 Hashnode
 Hubski
 Instapaper
+Itch.io
 Kongregate
 LessWrong
 LinkedIn
@@ -34,7 +36,7 @@ Trakt
 TryHackMe
 Velomania
 Vero
-Wordnik
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -46,3 +48,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
