@@ -6,6 +6,7 @@ Apple Discussions
 Archive.org
 Championat
 Chatujme.cz
+Codecademy
 DeviantArt
 Discord.bio
 GaiaOnline
@@ -30,7 +31,6 @@ RocketTube
 Scribd
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
