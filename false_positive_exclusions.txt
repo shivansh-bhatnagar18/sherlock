@@ -12,6 +12,7 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+Gumroad
 HackerEarth
 Hashnode
 Hubski
